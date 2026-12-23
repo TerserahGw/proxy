@@ -1,138 +1,56 @@
-TOTAL_PROXY=300
-TOTAL_VALID=167
-TOTAL_FAIL=133
-CHECKED_AT=2026-12-23T19:29:50.419Z
+TOTAL_PROXY=167
+TOTAL_VALID=116
+TOTAL_FAIL=51
+CHECKED_AT=2026-12-23T23:59:28.349Z
 
-1. socks4://189.203.181.34:1080 | Socket closed
-2. socks4://181.143.37.11:32767 | read ECONNRESET
-3. socks4://168.227.158.65:4145 | Proxy connection timed out
-4. socks4://202.40.179.18:4145 | Proxy connection timed out
-5. http://38.225.45.19:999 | ETIMEDOUT
-6. http://139.135.130.42:8081 | ETIMEDOUT
-7. socks4://213.231.5.20:1080 | Socket closed
-8. http://103.176.96.228:8082 | ETIMEDOUT
-9. socks4://80.92.227.185:5678 | read ECONNRESET
-10. http://192.203.0.70:999 | ETIMEDOUT
-11. http://103.190.113.126:9000 | ECONNRESET
-12. socks4://57.128.249.250:9052 | Proxy connection timed out
-13. http://38.41.0.62:11201 | ETIMEDOUT
-14. socks4://82.137.245.41:1080 | read ECONNRESET
-15. socks4://103.79.96.189:4153 | read ECONNRESET
-16. socks4://96.9.77.71:51080 | Proxy connection timed out
-17. socks4://103.105.79.18:1080 | Proxy connection timed out
-18. socks4://103.167.156.92:1080 | Proxy connection timed out
-19. socks5://43.133.21.24:3001 | Socks5 proxy rejected connection - Failure
-20. socks4://185.14.149.33:4145 | Socket closed
-21. socks4://103.143.214.81:5678 | read ECONNRESET
-22. socks4://1.179.172.45:31225 | Proxy connection timed out
-23. socks4://103.155.42.38:1080 | Proxy connection timed out
-24. socks5://148.230.146.98:1080 | Proxy connection timed out
-25. socks4://38.65.94.174:1080 | Proxy connection timed out
-26. socks4://103.53.110.45:10801 | Proxy connection timed out
-27. socks4://202.166.211.163:1080 | read ECONNRESET
-28. socks4://41.216.232.213:4153 | Proxy connection timed out
-29. http://103.25.220.61:8082 | ETIMEDOUT
-30. socks4://195.225.49.137:55774 | Proxy connection timed out
-31. socks4://103.231.105.158:4145 | Proxy connection timed out
-32. socks4://194.44.89.11:1080 | Proxy connection timed out
-33. socks4://200.125.40.38:5678 | Proxy connection timed out
-34. http://203.177.217.222:8082 | ETIMEDOUT
-35. socks4://103.102.13.107:8080 | Proxy connection timed out
-36. socks4://116.197.129.170:4145 | read ECONNRESET
-37. http://103.176.96.113:8082 | ETIMEDOUT
-38. socks5://1.10.186.131:1080 | Socket closed
-39. socks4://201.184.239.75:5678 | read ECONNRESET
-40. socks4://109.245.110.145:4145 | Proxy connection timed out
-41. socks5://217.171.85.178:1080 | ECONNABORTED
-42. http://160.191.130.67:8080 | ETIMEDOUT
-43. socks4://190.104.143.94:4153 | Proxy connection timed out
-44. socks5://203.189.153.170:1080 | Proxy connection timed out
-45. http://103.125.38.50:8080 | ETIMEDOUT
-46. socks4://1.4.195.114:4145 | Proxy connection timed out
-47. socks4://27.131.189.130:4153 | read ECONNRESET
-48. socks4://59.153.83.170:1081 | Proxy connection timed out
-49. socks4://45.115.115.37:9090 | read ECONNRESET
-50. socks4://152.231.81.19:1080 | Proxy connection timed out
-51. socks4://171.253.93.203:1040 | Proxy connection timed out
-52. socks5://78.154.184.205:1080 | read ECONNRESET
-53. socks5://47.247.129.230:1080 | Proxy connection timed out
-54. socks4://103.87.81.86:5678 | Proxy connection timed out
-55. socks4://103.83.28.216:5678 | read ECONNRESET
-56. socks5://47.247.130.138:1080 | Proxy connection timed out
-57. socks5://212.112.106.79:1080 | Proxy connection timed out
-58. http://103.146.26.110:8080 | ETIMEDOUT
-59. http://45.174.242.147:999 | ECONNRESET
-60. socks5://103.155.185.26:1088 | Proxy connection timed out
-61. socks5://171.253.93.203:1088 | Proxy connection timed out
-62. http://186.148.47.254:999 | ETIMEDOUT
-63. socks5://177.26.117.41:1080 | read ECONNRESET
-64. socks5://110.34.3.158:1080 | Proxy connection timed out
-65. socks5://220.135.195.152:10801 | Proxy connection timed out
-66. socks4://49.229.36.214:4153 | Proxy connection timed out
-67. socks4://200.105.192.6:5678 | read ECONNRESET
-68. socks5://171.253.88.221:1081 | Proxy connection timed out
-69. socks4://119.93.123.229:4145 | Proxy connection timed out
-70. socks4://123.108.98.89:5678 | Proxy connection timed out
-71. socks4://181.57.178.146:1080 | Proxy connection timed out
-72. http://45.194.7.12:999 | ETIMEDOUT
-73. socks4://94.247.241.70:51006 | read ECONNRESET
-74. http://45.68.63.201:999 | ETIMEDOUT
-75. socks5://197.211.1.66:1080 | Proxy connection timed out
-76. http://190.94.212.64:999 | ETIMEDOUT
-77. http://123.200.7.110:8080 | ETIMEDOUT
-78. socks4://122.252.179.66:5678 | Proxy connection timed out
-79. http://45.174.168.5:999 | ETIMEDOUT
-80. socks5://172.245.21.34:40577 | Socks5 proxy rejected connection - HostUnreachable
-81. http://103.245.108.217:8080 | ETIMEDOUT
-82. socks5://172.245.21.34:38943 | ECONNABORTED
-83. socks5://172.245.21.34:39817 | ECONNABORTED
-84. http://38.63.98.16:999 | ETIMEDOUT
-85. http://112.203.219.11:8082 | ETIMEDOUT
-86. http://45.198.20.166:8080 | ETIMEDOUT
-87. http://103.234.35.166:8080 | ETIMEDOUT
-88. http://89.19.116.161:8080 | ETIMEDOUT
-89. http://180.191.98.8:8080 | ETIMEDOUT
-90. http://181.78.95.30:999 | ETIMEDOUT
-91. http://190.94.213.20:999 | ETIMEDOUT
-92. http://132.255.23.183:999 | ETIMEDOUT
-93. socks5://172.245.21.34:34159 | Socks5 proxy rejected connection - HostUnreachable
-94. http://103.133.25.119:8080 | ETIMEDOUT
-95. http://103.189.138.254:8080 | ETIMEDOUT
-96. socks4://101.255.119.68:1081 | Proxy connection timed out
-97. socks5://202.62.55.95:1080 | Proxy connection timed out
-98. socks5://102.0.41.192:1080 | Proxy connection timed out
-99. http://38.19.43.105:999 | ETIMEDOUT
-100. http://180.191.232.74:8081 | ETIMEDOUT
-101. socks5://171.253.88.221:1083 | Proxy connection timed out
-102. http://95.140.113.74:6666 | ETIMEDOUT
-103. socks4://201.184.177.10:4153 | Proxy connection timed out
-104. http://203.201.190.43:8080 | ETIMEDOUT
-105. socks5://185.151.86.86:3699 | Proxy connection timed out
-106. http://206.135.62.8:999 | ETIMEDOUT
-107. socks4://47.85.9.228:10800 | ECONNABORTED
-108. socks5://47.85.9.228:10800 | ECONNABORTED
-109. socks5://78.29.56.178:1080 | Proxy connection timed out
-110. http://45.198.20.173:8080 | ETIMEDOUT
-111. http://191.97.3.2:999 | ETIMEDOUT
-112. http://160.191.173.53:8080 | ETIMEDOUT
-113. http://171.253.93.203:2056 | ETIMEDOUT
-114. http://45.224.22.63:999 | ETIMEDOUT
-115. http://184.82.161.169:8080 | ETIMEDOUT
-116. socks4://93.89.191.158:14080 | Proxy connection timed out
-117. socks4://79.106.170.158:4145 | Proxy connection timed out
-118. http://186.52.253.92:3128 | ETIMEDOUT
-119. socks5://118.70.151.55:1080 | Proxy connection timed out
-120. socks4://45.126.169.233:4145 | Socket closed
-121. socks5://62.162.197.140:1080 | read ECONNRESET
-122. http://27.74.247.173:8080 | Proxy connection ended before receiving CONNECT response
-123. http://37.59.138.176:8080 | ETIMEDOUT
-124. http://103.155.168.171:8299 | ETIMEDOUT
-125. http://45.133.107.128:81 | ETIMEDOUT
-126. http://103.172.121.28:8080 | ETIMEDOUT
-127. http://103.21.54.61:3128 | ETIMEDOUT
-128. http://104.168.136.196:3128 | ECONNABORTED
-129. http://103.227.186.209:6080 | ETIMEDOUT
-130. http://36.50.92.145:8080 | ETIMEDOUT
-131. http://103.234.35.147:3128 | ETIMEDOUT
-132. http://103.154.231.123:8090 | ETIMEDOUT
-133. http://180.191.52.42:8081 | ETIMEDOUT
+1. socks4://46.21.186.252:1080 | read ECONNRESET
+2. socks4://170.247.43.142:32812 | Proxy connection timed out
+3. socks4://213.6.253.113:1080 | read ECONNRESET
+4. http://129.226.206.61:80 | ECONNRESET
+5. socks4://179.189.248.121:5432 | Proxy connection timed out
+6. http://102.244.78.61:8083 | ERR_BAD_REQUEST
+7. socks5://45.179.145.12:6080 | Proxy connection timed out
+8. socks4://90.188.92.116:36335 | Socket closed
+9. socks5://187.251.238.198:1080 | read ECONNRESET
+10. socks4://119.63.95.3:4153 | Proxy connection timed out
+11. socks4://119.93.82.236:1080 | Proxy connection timed out
+12. socks4://103.158.13.191:100 | read ECONNRESET
+13. socks4://83.143.24.66:1080 | read ECONNRESET
+14. socks4://101.255.147.174:1080 | Proxy connection timed out
+15. socks4://103.203.234.5:1083 | Proxy connection timed out
+16. socks4://185.216.18.138:44550 | Socket closed
+17. socks4://187.86.153.254:30660 | Proxy connection timed out
+18. http://181.214.29.85:999 | Proxy connection ended before receiving CONNECT response
+19. socks4://83.143.24.29:5678 | Proxy connection timed out
+20. socks5://38.242.213.159:1080 | connect ECONNREFUSED 38.242.213.159:1080
+21. socks4://103.81.172.205:1080 | Proxy connection timed out
+22. socks4://129.205.244.185:5678 | Proxy connection timed out
+23. socks5://129.222.104.120:1080 | Proxy connection timed out
+24. socks5://94.232.62.170:1080 | Proxy connection timed out
+25. http://204.77.11.13:999 | ETIMEDOUT
+26. http://38.224.153.30:999 | ETIMEDOUT
+27. http://177.234.217.85:999 | ETIMEDOUT
+28. socks4://103.97.225.145:80 | Proxy connection timed out
+29. socks4://163.128.137.239:1080 | Socket closed
+30. socks4://168.232.213.9:4153 | Proxy connection timed out
+31. socks5://185.199.97.65:1080 | Proxy connection timed out
+32. socks4://197.157.195.154:1080 | Proxy connection timed out
+33. socks4://36.95.235.18:3629 | Proxy connection timed out
+34. socks4://117.4.26.246:1080 | Proxy connection timed out
+35. http://183.88.213.178:8080 | ETIMEDOUT
+36. http://129.146.90.203:3128 | ECONNREFUSED
+37. socks5://118.174.196.205:1080 | Proxy connection timed out
+38. socks4://36.37.244.41:5678 | Proxy connection timed out
+39. socks5://202.178.116.246:1080 | Proxy connection timed out
+40. socks5://102.207.176.52:1080 | Proxy connection timed out
+41. http://103.176.97.226:8082 | ETIMEDOUT
+42. socks4://186.194.234.18:4153 | Proxy connection timed out
+43. socks5://141.11.103.66:1080 | Proxy connection timed out
+44. http://119.93.207.214:8082 | ETIMEDOUT
+45. http://165.99.30.34:7777 | ETIMEDOUT
+46. http://180.191.23.171:8081 | ETIMEDOUT
+47. socks4://161.97.106.223:9050 | Proxy connection timed out
+48. socks5://161.97.106.223:9050 | Proxy connection timed out
+49. socks4://50.67.100.178:8080 | Proxy connection timed out
+50. socks4://144.91.83.39:9050 | Proxy connection timed out
+51. http://38.158.83.161:999 | ETIMEDOUT
